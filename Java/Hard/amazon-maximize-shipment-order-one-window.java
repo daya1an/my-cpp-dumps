@@ -1,3 +1,5 @@
+//https://www.fastprep.io/problems/amazon-maximize-shipment-order-one-window
+
 class Solution {
     public int[] maximizeShipmentOrder(int[] shipmentOrder, int windowSize) {
         // Write your code here.
